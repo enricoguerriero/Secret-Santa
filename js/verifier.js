@@ -10,7 +10,7 @@ const app = document.getElementById("app");
 async function main() {
   const [state, vd] = await Promise.all([rpc("get_state"), rpc("verifier_data")]);
   const parts = [
-    h("header", { class: "hero small" }, h("h1", {}, "🔍 Verifica imparziale"),
+    h("header", { class: "hero small" }, h("div", { class: "snow", "aria-hidden": "true" }), h("h1", { class: "glitch", "data-text": "🔍 Verifica imparziale" }, "🔍 Verifica imparziale"),
       h("p", { class: "info" }, state.title)),
     publicProof(state),
   ];

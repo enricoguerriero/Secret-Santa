@@ -111,7 +111,7 @@ function header() {
   const status = { open: "Iscrizioni aperte", closed: "Iscrizioni chiuse — in attesa dell'estrazione", drawn: "Estrazione fatta! 🎉" }[state.status];
   return h("header", { class: "hero" },
     h("div", { class: "snow", "aria-hidden": "true" }),
-    h("h1", {}, state.title),
+    h("h1", { class: "glitch", "data-text": state.title }, state.title),
     state.info ? h("p", { class: "info" }, state.info) : null,
     h("span", { class: "badge " + state.status }, status));
 }
