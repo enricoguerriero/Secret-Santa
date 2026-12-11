@@ -1,0 +1,16 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# In case you ever add tooling
+node_modules/
+
+# Local notes you don't want to publish (e.g. your admin password reminder)
+*.local
+*.local.md
+
+# NOTE: do NOT ignore js/config.js — GitHub Pages needs it, and the anon/publishable key in it is public by design.
