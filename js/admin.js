@@ -26,7 +26,7 @@ async function loginView() {
   try { ready = (await rpc("get_state")).admin_ready; } catch (e) { toast(e.message, "err"); }
   const p1 = h("input", { type: "password", placeholder: "Password admin", autocomplete: ready ? "current-password" : "new-password", required: true });
   const p2 = ready ? null : h("input", { type: "password", placeholder: "Ripeti la password", autocomplete: "new-password", required: true });
-  app.replaceChildren(h("header", { class: "hero small" }, h("div", { class: "snow", "aria-hidden": "true" }), h("h1", { class: "glitch", "data-text": "🎅 Pannello organizzatore" }, "🎅 Pannello organizzatore")),
+  app.replaceChildren(h("header", { class: "hero small" }, h("h1", {}, "🎅 Pannello organizzatore")),
     h("form", {
       class: "card", onsubmit: async (ev) => {
         ev.preventDefault();
@@ -135,7 +135,7 @@ function render() {
          drawBtn]);
 
   app.replaceChildren(
-    h("header", { class: "hero small" }, h("div", { class: "snow", "aria-hidden": "true" }), h("h1", { class: "glitch", "data-text": "🎅 Pannello organizzatore" }, "🎅 Pannello organizzatore"),
+    h("header", { class: "hero small" }, h("h1", {}, "🎅 Pannello organizzatore"),
       h("span", { class: "badge " + st.status }, { open: "Iscrizioni aperte", closed: "Iscrizioni chiuse", drawn: "Estrazione fatta" }[st.status])),
     infoCard, peopleCard, exclCard, verCard, drawCard,
     h("footer", {}, h("a", { href: "./" }, "← Pagina dei partecipanti"), " · ",
